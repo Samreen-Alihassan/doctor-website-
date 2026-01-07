@@ -1,0 +1,148 @@
+<!-- 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Header UI</title>
+  Tailwind CSS
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="oppointment.css">
+</head>
+<body class="bg-gray-100 h-screen">
+
+  Header Row
+  <header class="flex items-center justify-between bg-white px-6 py-3 shadow-md h-16">
+        <!-- Left: Empty / Spacer -->
+    <div></div>
+
+    <!-- Right: Text + Profile + Bell -->
+    <!-- <div class="flex items-center gap-3">
+    <!-- Bell -->
+      <!-- <button class="flex items-center justify-center w-9 h-9 rounded-full border border-gray-300 hover:bg-gray-100 transition">
+        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="w-5 h-5">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M14.857 17.082a23.848 23.848 0 005.454-1.31A8.967 8.967 0 0118 9.75v-.7a6 6 0 10-12 0v.7a8.967 8.967 0 01-2.312 6.022 23.848 0 005.455 1.31m5.714 0a3 3 0 11-5.714 0" />
+        </svg>
+      </button>
+
+      <!-- Text -->
+      <div class="text-right">
+        <h3 class="text-base font-semibold leading-tight">Premium Plan</h3>
+        <p class="text-xs text-gray-500">Get full access</p>
+      </div> --> -->
+
+      <!-- Profile -->
+      <img src="PROFILE.jpg" alt="profile" class="w-9 h-9 rounded-full object-cover" />
+
+    </div>
+
+    <!-- Left: Sidebar List (Full Height) -->
+  <aside id="long_list" class="w-64 h-full fixed left-0 top-0 pt-16 bg-white shadow-md">
+    <div class="p-4 space-y-2">
+      <h4 class="text-sm font-semibold text-gray-700 mb-2">Options</h4>
+
+      <div class="flex items-center gap-3 p-2 rounded-lg hover:bg-gray-100 cursor-pointer">
+        <span class="w-2 h-2 bg-blue-500 rounded-full"></span>
+        <p class="text-sm">Dashboard</p>
+      </div>
+
+      <div class="flex items-center gap-3 p-2 rounded-lg hover:bg-gray-100 cursor-pointer">
+        <span class="w-2 h-2 bg-green-500 rounded-full"></span>
+        <p class="text-sm">Subscriptions</p>
+      </div>
+
+      <div class="flex items-center gap-3 p-2 rounded-lg hover:bg-gray-100 cursor-pointer">
+        <span class="w-2 h-2 bg-purple-500 rounded-full"></span>
+        <p class="text-sm">Notifications</p>
+      </div>
+
+      <div class="flex items-center gap-3 p-2 rounded-lg hover:bg-gray-100 cursor-pointer">
+        <span class="w-2 h-2 bg-red-500 rounded-full"></span>
+        <p class="text-sm">Settings</p>
+      </div>
+    </div>
+  </aside>
+
+  </header>
+
+</body>
+</html>
+ -->
+
+ 
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Header UI</title>
+
+  <!-- Tailwind -->
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="bg-gray-100 h-screen">
+
+<!-- HEADER -->
+<header class="flex items-center justify-between bg-white px-6 py-3 shadow-md h-16 fixed w-full z-50">
+
+  <!-- ☰ Mobile toggle button -->
+  <button id="menuBtn" class="md:hidden text-gray-700 text-2xl">
+    ☰
+  </button>
+
+  <div></div>
+
+  <!-- Right -->
+  <div class="flex items-center gap-3">
+    <button class="w-9 h-9 rounded-full border flex items-center justify-center hover:bg-gray-100">
+      🔔
+    </button>
+
+    <div class="text-right">
+      <h3 class="text-base font-semibold">Premium Plan</h3>
+      <p class="text-xs text-gray-500">Get full access</p>
+    </div>
+
+    <img src="PROFILE.jpg" class="w-9 h-9 rounded-full object-cover" />
+  </div>
+</header>
+
+<!-- SIDEBAR -->
+<aside
+  id="sidebar"
+  class="
+    fixed left-0 top-16
+    w-64 bg-blue-500 text-white
+    transform -translate-y-full
+    md:translate-y-0 md:-translate-x-52
+    md:hover:translate-x-0
+    transition-all duration-300
+    h-[calc(100%-4rem)]
+    z-40
+  "
+>
+  <div class="p-4 space-y-3">
+    <h4 class="text-sm font-semibold mb-3">Options</h4>
+
+    <div class="p-2 rounded hover:bg-blue-400 cursor-pointer">Dashboard</div>
+    <div class="p-2 rounded hover:bg-blue-400 cursor-pointer">Subscriptions</div>
+    <div class="p-2 rounded hover:bg-blue-400 cursor-pointer">Notifications</div>
+    <div class="p-2 rounded hover:bg-blue-400 cursor-pointer">Settings</div>
+  </div>
+</aside>
+
+<!-- SCRIPT (mobile click) -->
+<script>
+  const btn = document.getElementById("menuBtn");
+  const sidebar = document.getElementById("sidebar");
+
+  btn.addEventListener("click", () => {
+    sidebar.classList.toggle("-translate-y-full");
+  });
+</script>
+
+</body>
+</html>
+

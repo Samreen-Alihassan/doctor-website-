@@ -1,0 +1,232 @@
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Header UI</title>
+
+  <!-- Tailwind -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="oppointment.css">
+</head>
+
+<body class="bg-gray-100 h-screen">
+
+<!-- HEADER -->
+<header class="flex items-center justify-between bg-white px-6 py-3 shadow-md h-16 fixed w-full z-50">
+
+  <!-- ☰ Mobile toggle button -->
+  <button id="menuBtn" class="md:hidden text-gray-700 text-2xl">
+    ☰
+  </button>
+
+  <div></div>
+
+  <!-- Right -->
+  <div class="flex items-center gap-3">
+    <button class="w-9 h-9 rounded-full border flex items-center justify-center hover:bg-gray-100">
+      🔔
+    </button>
+
+    <div class="text-right">
+      <h3 class="text-base font-semibold">Premium Plan</h3>
+      <p class="text-xs text-gray-500">Get full access</p>
+    </div>
+
+    <img src="PROFILE.jpg" class="w-9 h-9 rounded-full object-cover" />
+  </div>
+</header>
+
+<!-- SIDEBAR -->
+<aside
+  id="sidebar"
+  class="
+    fixed left-0 top-16
+    w-64 bg-blue-500 text-white
+    transform -translate-y-full
+    md:translate-y-0 md:-translate-x-52
+    md:hover:translate-x-0
+    transition-all duration-300
+    h-[calc(100%-4rem)]
+    z-40
+  "
+>
+  <div class="p-4 space-y-3">
+    <h4 class="text-sm font-semibold mb-3">Options</h4>
+
+    <div class="p-2 rounded hover:bg-blue-400 cursor-pointer">Dashboard</div>
+    <div class="p-2 rounded hover:bg-blue-400 cursor-pointer">Subscriptions</div>
+    <div class="p-2 rounded hover:bg-blue-400 cursor-pointer">Notifications</div>
+    <div class="p-2 rounded hover:bg-blue-400 cursor-pointer">Settings</div>
+  </div>
+</aside>
+<!-- new  -->
+<main class="pt-20 px-6 ml-0 md:ml-24 main">
+  <!-- TOP BAR -->
+  <div class="flex items-center justify-between mb-6 main_mini">
+    <!-- Left title -->
+    <h1 class="text-2xl font-semibold text-gray-800">
+      Book Appointment
+    </h1>
+  </div>
+</main>
+
+
+<div class="max-w-4xl mx-auto bg-white rounded-lg border shadow-md p-6 mb-6">
+
+  <!-- Top Row: Picture + Name + Job -->
+  <div class="flex flex-wrap md:flex-nowrap items-center gap-6 mb-4">
+
+    <!-- Picture -->
+    <img src="doctor.jpg" alt="Doctor" class="w-24 h-24 rounded-full object-cover border border-gray-200">
+
+    <!-- Name + Job -->
+    <div class="flex-1 min-w-[150px]">
+      <h2 class="text-2xl font-semibold text-gray-800">Dr. John Doe</h2>
+      <p class="text-gray-600 text-sm mt-1">Cardiologist</p>
+    </div>
+  </div>
+
+  <!-- Middle Row: Availability | Experience | Rating -->
+  <div class="flex flex-wrap gap-6 text-gray-700 mb-4 text-sm">
+    <p><span class="font-semibold">Availability:</span> Mon-Fri</p>
+    <p><span class="font-semibold">Experience:</span> 10 Years</p>
+    <p><span class="font-semibold">Rating:</span> ⭐⭐⭐⭐☆</p>
+  </div>
+
+  <!-- Bottom Row: Paragraph -->
+  <p class="text-gray-700 text-sm">
+    Dr. John Doe specializes in heart conditions and regular checkups. He is available on weekdays and provides excellent patient care. Please schedule appointments in advance.
+  </p>
+
+</div>
+<div class="max-w-4xl mx-auto my-6 px-4">
+
+  <!-- Top small paragraph -->
+  <p class="text-black text-sm font-semibold mb-2"> Select Day</p>
+
+  <!-- Buttons container -->
+  <div class="flex flex-wrap gap-4">
+
+    <!-- Button 1 -->
+    <button
+      class="date-btn flex-1 min-w-[100px] px-4 py-4 border rounded-lg text-center hover:bg-blue-100 transition"
+    >
+      <div class="font-semibold">Mon</div>
+      <div class="text-gray-700 mt-1">12</div>
+    </button>
+
+    <!-- Button 2 -->
+    <button
+      class="date-btn flex-1 min-w-[100px] px-4 py-4 border rounded-lg text-center hover:bg-blue-100 transition"
+    >
+      <div class="font-semibold">Tue</div>
+      <div class="text-gray-700 mt-1">7</div>
+    </button>
+
+    <!-- Button 3 -->
+    <button
+      class="date-btn flex-1 min-w-[100px] px-4 py-4 border rounded-lg text-center hover:bg-blue-100 transition"
+    >
+      <div class="font-semibold">Fri</div>
+      <div class="text-gray-700 mt-1">9</div>
+    </button>
+
+  </div>
+</div>
+
+<div class="max-w-4xl mx-auto my-6 px-4">
+
+  <!-- Top small paragraph -->
+  <p class="text-black text-sm font-semibold mb-2">Select Time</p>
+
+  <!-- Buttons container -->
+  <div class="flex flex-wrap gap-4">
+
+    <!-- Time Buttons 1-12 -->
+    <button class="time-btn flex-1 min-w-[100px] px-4 py-3 border rounded-lg text-center hover:bg-blue-100 transition">1</button>
+    <button class="time-btn flex-1 min-w-[100px] px-4 py-3 border rounded-lg text-center hover:bg-blue-100 transition">2</button>
+    <button class="time-btn flex-1 min-w-[100px] px-4 py-3 border rounded-lg text-center hover:bg-blue-100 transition">3</button>
+    <button class="time-btn flex-1 min-w-[100px] px-4 py-3 border rounded-lg text-center hover:bg-blue-100 transition">4</button>
+    <button class="time-btn flex-1 min-w-[100px] px-4 py-3 border rounded-lg text-center hover:bg-blue-100 transition">5</button>
+    <button class="time-btn flex-1 min-w-[100px] px-4 py-3 border rounded-lg text-center hover:bg-blue-100 transition">6</button>
+
+    <button class="time-btn flex-1 min-w-[100px] px-4 py-3 border rounded-lg text-center hover:bg-blue-100 transition">7</button>
+    <button class="time-btn flex-1 min-w-[100px] px-4 py-3 border rounded-lg text-center hover:bg-blue-100 transition">8</button>
+    <button class="time-btn flex-1 min-w-[100px] px-4 py-3 border rounded-lg text-center hover:bg-blue-100 transition">9</button>
+    <button class="time-btn flex-1 min-w-[100px] px-4 py-3 border rounded-lg text-center hover:bg-blue-100 transition">10</button>
+    <button class="time-btn flex-1 min-w-[100px] px-4 py-3 border rounded-lg text-center hover:bg-blue-100 transition">11</button>
+    <button class="time-btn flex-1 min-w-[100px] px-4 py-3 border rounded-lg text-center hover:bg-blue-100 transition">12</button>
+
+  </div>
+</div>
+<div class="max-w-4xl mx-auto my-6 px-4">
+
+  <!-- Label -->
+  <p class="text-black text-sm font-semibold mb-2">Reason for Appointment</p>
+
+  <!-- Textarea -->
+  <textarea
+    class="w-full h-32 p-4 border rounded-lg resize-none focus:outline-none focus:ring-2 focus:ring-blue-400 mb-4"
+    placeholder="Write your reason here..."
+  ></textarea>
+
+  <!-- Book Appointment button -->
+  <div class="flex">
+    <button
+      class="px-6 py-3 bg-blue-500 text-white font-semibold rounded-lg hover:bg-blue-600 transition"
+    >
+      Book Appointment
+    </button>
+  </div>
+
+</div>
+
+
+<!-- JS for active button -->
+<script>
+  const timeButtons = document.querySelectorAll(".time-btn");
+
+  timeButtons.forEach(btn => {
+    btn.addEventListener("click", () => {
+      // remove active from all
+      timeButtons.forEach(b => b.classList.remove("bg-blue-500", "text-white"));
+      // add active to clicked
+      btn.classList.add("bg-blue-500", "text-white");
+    });
+  });
+</script>
+
+
+<!-- JS for selected button -->
+<script>
+  const dateButtons = document.querySelectorAll(".date-btn");
+
+  dateButtons.forEach(btn => {
+    btn.addEventListener("click", () => {
+      // remove active from all
+      dateButtons.forEach(b => b.classList.remove("bg-blue-500", "text-white"));
+      // add active to clicked
+      btn.classList.add("bg-blue-500", "text-white");
+    });
+  });
+</script>
+
+
+
+
+<!-- SCRIPT (mobile click) -->
+<script>
+  const btn = document.getElementById("menuBtn");
+  const sidebar = document.getElementById("sidebar");
+
+  btn.addEventListener("click", () => {
+    sidebar.classList.toggle("-translate-y-full");
+  });
+</script>
+
+</body>
+</html>
+

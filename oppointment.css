@@ -1,0 +1,15 @@
+
+
+.main{
+  margin-left: 6rem;
+}
+
+.main_mini{
+  margin-top: 3rem;
+}
+
+.body_layout{
+  display: flex;
+  gap: 1rem;
+
+}

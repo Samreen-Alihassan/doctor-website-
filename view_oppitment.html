@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Header UI with Dropdown</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="oppointment.css">
+</head>
+<body>
+
+  <!-- Left Sidebar Dropdown moved inside Header -->
+  <header class="flex items-center justify-between bg-white px-6 py-3 shadow-md h-16 w-full">
+    <!-- Left: Dropdown Button -->
+    <div class="relative group">
+      <button class="bg-gray-100 p-2 rounded-md text-left hover:bg-gray-200"><img class="logo" src="logo.jpg"></button>
+      <div class="absolute left-0 mt-1 w-64 bg-white shadow-lg rounded-b-xl opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-300 z-10">
+        <ul class="space-y-2 p-4">
+          <li class="hover:bg-gray-100 p-2 rounded">Dashboard</li>
+          <li class="hover:bg-gray-100 p-2 rounded">Subscriptions</li>
+          <li class="hover:bg-gray-100 p-2 rounded">Notifications</li>
+          <li class="hover:bg-gray-100 p-2 rounded">Settings</li>
+          <li class="hover:bg-gray-100 p-2 rounded">Profile</li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- Right: Text + Profile + Bell -->
+    <div class="flex items-center gap-3">
+      <!-- Bell -->
+      <button class="flex items-center justify-center w-9 h-9 rounded-full border border-gray-300 hover:bg-gray-100 transition">
+        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="w-5 h-5">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M14.857 17.082a23.848 23.848 0 005.454-1.31A8.967 8.967 0 0118 9.75v-.7a6 6 0 10-12 0v.7a8.967 8.967 0 01-2.312 6.022 23.848 0 005.455 1.31m5.714 0a3 3 0 11-5.714 0" />
+        </svg>
+      </button>
+
+      <!-- Text -->
+      <div class="text-right">
+        <h3 class="text-base font-semibold leading-tight">Premium Plan</h3>
+        <p class="text-xs text-gray-500">Get full access</p>
+      </div>
+
+      <!-- Profile -->
+      <img src="PROFILE.jpg" alt="profile" class="w-9 h-9 rounded-full object-cover" />
+    </div>
+  </header>
+
+  <h1 class="heading">View Appotiment
+  </h1>
+  
+
+
+  <!-- Cards Wrapper -->
+  <div class="max-w-7xl mx-auto grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+
+    <!-- Doctor Card 1 -->
+    <div id="box" class="bg-white rounded-2xl shadow-lg p-5">
+      <div class="flex items-center justify-between">
+        <div class="flex items-center gap-4">
+          <img src="PROFILE.jpg" alt="Doctor" class="w-14 h-14 rounded-full object-cover" />
+          <div>
+            <h3 class="text-lg font-semibold">Dr. Ahmed Khan</h3>
+            <p id="main_name" class="text-sm" >Cardiologist</p>
+          </div>
+        </div>
+        <button class="w-9 h-9 flex items-center justify-center rounded-full bg-gray-100 hover:bg-gray-200">➜</button>
+      </div>
+
+      <div class="mt-4 space-y-2 text-sm text-gray-600">
+        <p><span class="font-medium">Available:</span> Mon – Fri (Online)</p>
+        <p><span class="font-medium">Experience:</span> 8 Years</p>
+      </div>
+
+      <div class="mt-4 flex items-center gap-1">
+        <span class="text-yellow-400">★</span>
+        <span class="text-yellow-400">★</span>
+        <span class="text-yellow-400">★</span>
+        <span class="text-yellow-400">★</span>
+        <span class="text-gray-300">★</span>
+        <span class="ml-2 text-sm text-gray-500">4.0</span>
+      </div>
+    </div>
+
+    <!-- Doctor Card 2 -->
+    <div id="box" class="bg-white rounded-2xl shadow-lg p-5">
+      <div class="flex items-center justify-between">
+        <div class="flex items-center gap-4">
+          <img src="PROFILE.jpg" alt="Doctor" class="w-14 h-14 rounded-full object-cover" />
+          <div>
+            <h3 class="text-lg font-semibold">Dr. Sara Ali</h3>
+            <p id="main_name" class="text-sm">Dermatologist</p>
+          </div>
+        </div>
+        <button class="w-9 h-9 flex items-center justify-center rounded-full bg-gray-100 hover:bg-gray-200">➜</button>
+      </div>
+
+      <div class="mt-4 space-y-2 text-sm text-gray-600">
+        <p><span class="font-medium">Available:</span> Tue – Sat (Online)</p>
+        <p><span class="font-medium">Experience:</span> 6 Years</p>
+      </div>
+
+      <div class="mt-4 flex items-center gap-1">
+        <span class="text-yellow-400">★</span>
+        <span class="text-yellow-400">★</span>
+        <span class="text-yellow-400">★</span>
+        <span class="text-yellow-400">★</span>
+        <span class="text-yellow-400">★</span>
+        <span class="ml-2 text-sm text-gray-500">5.0</span>
+      </div>
+    </div>
+
+    <!-- Doctor Card 3 -->
+    <div id="box" class="bg-white rounded-2xl shadow-lg p-5">
+      <div class="flex items-center justify-between">
+        <div class="flex items-center gap-4">
+          <img src="PROFILE.jpg" alt="Doctor" class="w-14 h-14 rounded-full object-cover" />
+          <div>
+            <h3 class="text-lg font-semibold">Dr. Usman Raza</h3>
+            <p id="main_name" class="text-sm">Neurologist</p>
+          </div>
+        </div>
+        <button class="w-9 h-9 flex items-center justify-center rounded-full bg-gray-100 hover:bg-gray-200">➜</button>
+      </div>
+
+      <div class="mt-4 space-y-2 text-sm text-gray-600">
+        <p><span class="font-medium">Available:</span> Mon – Thu (Online)</p>
+        <p><span class="font-medium">Experience:</span> 10 Years</p>
+      </div>
+
+      <div class="mt-4 flex items-center gap-1">
+        <span class="text-yellow-400">★</span>
+        <span class="text-yellow-400">★</span>
+        <span class="text-yellow-400">★</span>
+        <span class="text-gray-300">★</span>
+        <span class="text-gray-300">★</span>
+        <span class="ml-2 text-sm text-gray-500">3.0</span>
+      </div>
+    </div>
+
+  </div>
+
+
+</body>
+</html>

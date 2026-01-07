@@ -1,0 +1,218 @@
+
+ 
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Header UI</title>
+
+  <!-- Tailwind -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="oppointment.css">
+</head>
+
+<body class="bg-gray-100 h-screen">
+
+<!-- HEADER -->
+<header class="flex items-center justify-between bg-white px-6 py-3 shadow-md h-16 fixed w-full z-50">
+
+  <!-- ☰ Mobile toggle button -->
+  <button id="menuBtn" class="md:hidden text-gray-700 text-2xl">
+    ☰
+  </button>
+
+  <div></div>
+
+  <!-- Right -->
+  <div class="flex items-center gap-3">
+    <button class="w-9 h-9 rounded-full border flex items-center justify-center hover:bg-gray-100">
+      🔔
+    </button>
+
+    <div class="text-right">
+      <h3 class="text-base font-semibold">Premium Plan</h3>
+      <p class="text-xs text-gray-500">Get full access</p>
+    </div>
+
+    <img src="PROFILE.jpg" class="w-9 h-9 rounded-full object-cover" />
+  </div>
+</header>
+
+<!-- SIDEBAR -->
+<aside
+  id="sidebar"
+  class="
+    fixed left-0 top-16
+    w-64 bg-blue-500 text-white
+    transform -translate-y-full
+    md:translate-y-0 md:-translate-x-52
+    md:hover:translate-x-0
+    transition-all duration-300
+    h-[calc(100%-4rem)]
+    z-40
+  "
+>
+  <div class="p-4 space-y-3">
+    <h4 class="text-sm font-semibold mb-3">Options</h4>
+
+    <div class="p-2 rounded hover:bg-blue-400 cursor-pointer">Dashboard</div>
+    <div class="p-2 rounded hover:bg-blue-400 cursor-pointer">Subscriptions</div>
+    <div class="p-2 rounded hover:bg-blue-400 cursor-pointer">Notifications</div>
+    <div class="p-2 rounded hover:bg-blue-400 cursor-pointer">Settings</div>
+  </div>
+</aside>
+<!-- new  -->
+<main class="pt-20 px-6 main"> 
+
+  <!-- TOP BAR -->
+  <div class="flex items-center justify-between mb-6 main_mini">
+
+    <!-- Left title -->
+    <h1 class="text-2xl font-semibold text-gray-800">
+      View Appointment
+    </h1>
+
+    <!-- Right button -->
+    <!-- Pending Dropdown Button -->
+<div class="relative inline-block text-left">
+  <select class="border border-gray-300 rounded-md px-3 py-1 text-sm bg-white focus:outline-none focus:ring-2 focus:ring-blue-400">
+    <option>Pending</option>
+    <option>Approved</option>
+    <option>Completed</option>
+    <option>Cancelled</option>
+  </select>
+</div>
+
+
+  </div>
+
+  <!-- Neeche tum apna content banati raho -->
+  <div class="body_layout">
+    <div class="max-w-md mx-auto bg-white rounded-lg border-t-4 border-blue-500 shadow-md p-4 mb-6">
+
+  <!-- Top row: picture + name + doctor + button -->
+  <div class="flex items-center justify-between mb-4">
+
+    <!-- Left: picture + name + doctor -->
+    <div class="flex items-center gap-3">
+      <img src="doctor.jpg" alt="Doctor" class="w-16 h-16 rounded-full object-cover border border-gray-200">
+      <div>
+        <h2 class="text-lg font-semibold">Dr. John Doe</h2>
+        <p class="text-sm text-gray-500">Cardiologist</p>
+      </div>
+    </div>
+
+    <!-- Right: Pending button -->
+    <button class="px-3 py-1 text-sm rounded-md border border-gray-300 text-gray-700 hover:bg-gray-100">
+      Pending
+    </button>
+
+  </div>
+
+  <!-- Middle row: Date, Time, Phone -->
+  <div class="flex items-center justify-between text-sm text-gray-600 mb-4">
+    <p>Date: 05 Jan 2026</p>
+    <p>Time: 11:30 AM</p>
+    <p>Phone: +92 300 1234567</p>
+  </div>
+
+  <!-- Bottom paragraph -->
+  <p class="text-gray-700 text-sm">
+    Patient has mild chest pain and scheduled for follow-up. Keep monitoring blood pressure and heart rate regularly.
+  </p>
+
+</div>
+
+<!-- second  -->
+ <div class="max-w-md mx-auto bg-white rounded-lg border-t-4 border-blue-500 shadow-md p-4 mb-6">
+
+  <!-- Top row: picture + name + doctor + button -->
+  <div class="flex items-center justify-between mb-4">
+
+    <!-- Left: picture + name + doctor -->
+    <div class="flex items-center gap-3">
+      <img src="doctor.jpg" alt="Doctor" class="w-16 h-16 rounded-full object-cover border border-gray-200">
+      <div>
+        <h2 class="text-lg font-semibold">Dr. John Doe</h2>
+        <p class="text-sm text-gray-500">Cardiologist</p>
+      </div>
+    </div>
+
+    <!-- Right: Pending button -->
+    <button class="px-3 py-1 text-sm rounded-md border border-gray-300 text-gray-700 hover:bg-gray-100">
+      Pending
+    </button>
+
+  </div>
+
+  <!-- Middle row: Date, Time, Phone -->
+  <div class="flex items-center justify-between text-sm text-gray-600 mb-4">
+    <p>Date: 05 Jan 2026</p>
+    <p>Time: 11:30 AM</p>
+    <p>Phone: +92 300 1234567</p>
+  </div>
+
+  <!-- Bottom paragraph -->
+  <p class="text-gray-700 text-sm">
+    Patient has mild chest pain and scheduled for follow-up. Keep monitoring blood pressure and heart rate regularly.
+  </p>
+
+</div>
+<!-- thrid  -->
+ <div class="max-w-md mx-auto bg-white rounded-lg border-t-4 border-blue-500 shadow-md p-4 mb-6">
+
+  <!-- Top row: picture + name + doctor + button -->
+  <div class="flex items-center justify-between mb-4">
+
+    <!-- Left: picture + name + doctor -->
+    <div class="flex items-center gap-3">
+      <img src="doctor.jpg" alt="Doctor" class="w-16 h-16 rounded-full object-cover border border-gray-200">
+      <div>
+        <h2 class="text-lg font-semibold">Dr. John Doe</h2>
+        <p class="text-sm text-gray-500">Cardiologist</p>
+      </div>
+    </div>
+
+    <!-- Right: Pending button -->
+    <button class="px-3 py-1 text-sm rounded-md border border-gray-300 text-gray-700 hover:bg-gray-100">
+      Pending
+    </button>
+
+  </div>
+
+  <!-- Middle row: Date, Time, Phone -->
+  <div class="flex items-center justify-between text-sm text-gray-600 mb-4">
+    <p>Date: 05 Jan 2026</p>
+    <p>Time: 11:30 AM</p>
+    <p>Phone: +92 300 1234567</p>
+  </div>
+
+  <!-- Bottom paragraph -->
+  <p class="text-gray-700 text-sm">
+    Patient has mild chest pain and scheduled for follow-up. Keep monitoring blood pressure and heart rate regularly.
+  </p>
+
+</div>
+
+
+  </div>
+
+</main>
+
+
+
+<!-- SCRIPT (mobile click) -->
+<script>
+  const btn = document.getElementById("menuBtn");
+  const sidebar = document.getElementById("sidebar");
+
+  btn.addEventListener("click", () => {
+    sidebar.classList.toggle("-translate-y-full");
+  });
+</script>
+
+</body>
+</html>
+
